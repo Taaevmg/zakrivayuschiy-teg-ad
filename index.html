@@ -2,17 +2,33 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Закрывающий тег</title>
+    <!-- Порядок подключения важен: шрифты → переменные → глобальные → собственные → анимации -->
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
+  <body>
+    <header class="header">
+      <!-- Содержимое шапки будет на следующем шаге -->
+    </header>
+
+    <main class="main">
+      <!-- Секция с карточками -->
+    </main>
+
+    <footer class="footer">
+      <!-- Футер -->
+    </footer>
+
+    <!-- Модальное окно (будет реализовано позже) -->
+    <dialog class="modal" id="save-modal">
+      <!-- Содержимое окна -->
+    </dialog>
+
     <script src="./scripts/like.js"></script>
   </body>
 </html>
